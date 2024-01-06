@@ -12,8 +12,10 @@ Variables are declared with the `var` keyword. The value of the variable can be 
 
 ```phi
 import io;
+import os;
 var name = "upizpp";
 var age = 15;
 io.print(name);
 io.print(age);
+os.system("pause");
 ```
