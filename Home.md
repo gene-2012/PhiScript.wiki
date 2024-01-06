@@ -6,7 +6,7 @@ PhiScript is an interpreted programming language that I have created with the go
 
 ## Content
 
-- [φPhiScript](#φphiscript)
+- [Welcome to φPhiScript](#welcome-to-φphiscript)
   - [Content](#content)
   - [Features](#features)
   - [Build](#build)
