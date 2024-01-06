@@ -1,12 +1,12 @@
 # Importing Modules
 
-## Usage of `import`
+## Usage
 
 ```phi
 import <module name>;
 ```
 
-## Example of `import`
+## Example
 
 ```phi
 import io;  // import input/output module
